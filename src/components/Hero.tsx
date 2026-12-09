@@ -116,11 +116,12 @@ export function Hero() {
           </div>
 
           <h1 className="font-display text-4xl font-bold tracking-tight text-slate-900 sm:text-6xl dark:text-white">
-            Building{' '}
             <span className="bg-gradient-to-r from-cyan-400 via-indigo-400 to-emerald-400 bg-clip-text text-transparent">
-              intelligent
-            </span>{' '}
-            web, AI &amp; IoT systems.
+              Software Developer
+            </span>
+            <span className="mt-2 block text-2xl font-semibold text-slate-700 sm:text-3xl dark:text-slate-200">
+              crafting modern web, AI &amp; real-world apps.
+            </span>
           </h1>
 
           <div className="mt-4 flex items-center gap-3">
